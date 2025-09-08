@@ -21,13 +21,13 @@ Me caracterizo por ser trabajadora, resolutiva y con gran capacidad para aprende
 ---
 
 ## 🌟 Proyectos destacados
-👮🏻‍♀️ [Comisaría Colón](#) – Proyecto grupal cuyo objetivo fue es desarrollo de una web pública de la Comisaría Colón con acceso privado para personal policial. <br>
+👮🏻‍♀️ [Comisaría Colón](https://github.com/KiimGL/CO_misaria) – Proyecto grupal cuyo objetivo fue es desarrollo de una web pública de la Comisaría Colón con acceso privado para personal policial. <br>
  <div align="center">
  <img width="90%" height="auto" margin="0" src="https://github.com/user-attachments/assets/230ecf59-e110-47c7-a9ac-129ed8c9d540"/>
  </div>
  <br>
  
-🎓 [Mentoría UC3M](#) – Proyecto personal. Página web pública destinada al programa de mentoría ofertado por la Universidad Carlos III de Madrid. Cuenta con área personal del alumnado.
+🎓 [Mentoría UC3M](https://github.com/KiimGL/MENTORIA-UC3M) – Proyecto personal. Página web pública destinada al programa de mentoría ofertado por la Universidad Carlos III de Madrid. Cuenta con área personal del alumnado.
 <br>
 
  <div align="center">
@@ -35,14 +35,14 @@ Me caracterizo por ser trabajadora, resolutiva y con gran capacidad para aprende
  </div>
 <br>
 
-🧴 [Kotoe Beauty](#) – Proyecto personal. App de ecommerce (iOs) para la marca Kotoe Beauty, donde se comercializan productos de cosmética coreana en el mercado europeo.<br>
+🧴 [Kotoe Beauty](https://kimberlygracialol80b.myportfolio.com/kotoe-beauty-case-study) – Proyecto personal. App de ecommerce (iOs) para la marca Kotoe Beauty, donde se comercializan productos de cosmética coreana en el mercado europeo.<br>
 
 <div align="center">
 <img width="90%" height="auto" margin="0" src="https://github.com/user-attachments/assets/cb0366c0-6611-4437-90e7-54a38f64a4dd"/>
 </div>
 <br>
 
-🌱 [VerteVerde](#) – Proyecto grupal. App (iOs) cuyo objetivo es concienciar y guiar al usuario hacia una vida y
+🌱 [VerteVerde](https://kimberlygracialol80b.myportfolio.com/fasrev) – Proyecto grupal. App (iOs) cuyo objetivo es concienciar y guiar al usuario hacia una vida y
  hábitos más sostenibles y respetuosos con el medioambiente.<br>
  
  <div align="center">
