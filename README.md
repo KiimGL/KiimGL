@@ -7,7 +7,7 @@ Me apasiona crear interfaces claras, usables y atractivas, uniendo la lógica de
 Me caracterizo por ser trabajadora, resolutiva y con gran capacidad para aprender nuevas herramientas y metodologías.
 
 ## 🎯 Actualmente
-- 👩🏻‍💻 En búsqueda activa de mi primera experiencia como Desarolladora Web
+- 👩🏻‍💻 En búsqueda activa de mi primera experiencia como Desarrolladora Web
 - 📚 Ampliando mis conocimientos de **JavaScript**  
 - 🤝 Buscando colaborar en proyectos que me permitan crecer como **Frontend Developer Junior / UX/UI Designer**  
 
